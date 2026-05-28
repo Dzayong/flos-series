@@ -8,6 +8,7 @@
 import { useState } from 'react';
 import { Save, Loader2, CheckCircle2, Phone, MapPin, Mail, Store } from 'lucide-react';
 import { StoreSettings } from '@/types';
+import { toast } from '@/lib/toast';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -68,7 +69,7 @@ export default function SettingsClient({ initialSettings }: Props) {
       setSaved(true);
       setTimeout(() => setSaved(false), 3000);
     } catch {
-      alert('Gagal menyimpan settings. Coba lagi.');
+      toast('Gagal menyimpan settings', 'error');
     } finally {
       setSaving(false);
     }

@@ -14,6 +14,7 @@ import {
 import { Product } from '@/types';
 import { formatRupiah } from '@/lib/whatsapp';
 import { proxyUrl, isValidImageUrl } from '@/lib/image';
+import { toast } from '@/lib/toast';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -70,10 +71,10 @@ export default function ProductsClient({ initialProducts }: Props) {
         setForm((f) => ({ ...f, foto_url: data.data.url }));
         setPreviewUrl(data.data.url);
       } else {
-        alert('Upload gagal: ' + data.error);
+        toast('Upload gagal: ' + data.error, 'error');
       }
     } catch {
-      alert('Upload gagal. Coba lagi.');
+      toast('Upload gagal, coba lagi', 'error');
     } finally {
       setUploading(false);
     }
@@ -106,7 +107,7 @@ export default function ProductsClient({ initialProducts }: Props) {
       }
       resetForm();
     } catch {
-      alert('Gagal menyimpan. Coba lagi.');
+      toast('Gagal menyimpan produk', 'error');
     } finally {
       setSaving(false);
     }
@@ -119,7 +120,7 @@ export default function ProductsClient({ initialProducts }: Props) {
       await fetch(`/api/products/${id}`, { method: 'DELETE' });
       setProducts((prev) => prev.filter((p) => p.id !== id));
     } catch {
-      alert('Gagal menghapus. Coba lagi.');
+      toast('Gagal menghapus produk', 'error');
     } finally {
       setDeletingId(null);
     }

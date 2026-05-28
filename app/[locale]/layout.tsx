@@ -12,6 +12,7 @@ import { routing } from '@/i18n/routing';
 import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import Toaster from '@/components/Toaster';
 
 interface Props {
   children: React.ReactNode;
@@ -48,6 +49,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           {children}
         </main>
         <Footer />
+        <Toaster />
       </div>
     </NextIntlClientProvider>
   );

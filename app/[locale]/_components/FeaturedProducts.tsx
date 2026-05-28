@@ -53,7 +53,7 @@ export default function FeaturedProducts({ products, locale }: Props) {
         ) : (
           <>
             {/* Product grid dengan stagger animation */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 lg:gap-6">
               {products.slice(0, 6).map((product, i) => (
                 <AnimateOnScroll
                   key={product.id}

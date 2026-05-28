@@ -6,6 +6,7 @@
  */
 
 import type { Metadata } from 'next';
+import Toaster from '@/components/Toaster';
 
 export const metadata: Metadata = {
   title: {
@@ -18,6 +19,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   return (
     <div className="min-h-screen bg-background">
       {children}
+      <Toaster />
     </div>
   );
 }

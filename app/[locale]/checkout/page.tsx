@@ -18,6 +18,7 @@ import { ArrowLeft, MessageCircle, ShoppingBag, Package, Trash2 } from 'lucide-r
 import { CartItem, CheckoutData } from '@/types';
 import { getCart, clearCart, updateCartQuantity, removeFromCart, getCartCount } from '@/lib/cart';
 import { buildWhatsAppUrl, formatRupiah, calculateTotal } from '@/lib/whatsapp';
+import { proxyUrl, isValidImageUrl } from '@/lib/image';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -169,8 +170,8 @@ export default function CheckoutPage() {
                   <div key={item.product.id} className="flex items-center gap-4">
                     {/* Foto */}
                     <div className="relative w-16 h-16 rounded-xl overflow-hidden bg-flos-cream flex-shrink-0">
-                      {item.product.foto_url && item.product.foto_url !== 'https://imgbb.com/xxx' ? (
-                        <Image src={item.product.foto_url} alt={item.product.nama} fill className="object-cover" sizes="64px" />
+                      {isValidImageUrl(item.product.foto_url) ? (
+                        <Image src={proxyUrl(item.product.foto_url)} alt={item.product.nama} fill unoptimized className="object-cover" sizes="64px" />
                       ) : (
                         <div className="w-full h-full flex items-center justify-center">
                           <Package className="h-6 w-6 text-flos-pink/30" />
