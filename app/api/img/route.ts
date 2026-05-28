@@ -64,7 +64,7 @@ export async function GET(req: NextRequest) {
   try {
     const { buffer, contentType } = await fetchExternal(url);
 
-    return new NextResponse(buffer, {
+    return new NextResponse(new Uint8Array(buffer), {
       headers: {
         'Content-Type': contentType,
         'Cache-Control': 'public, max-age=604800, stale-while-revalidate=2592000',
