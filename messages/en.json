@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "catalog": "Catalog",
+    "about": "About",
+    "cart": "Cart",
+    "checkout": "Checkout"
+  },
+  "hero": {
+    "tagline": "Freshly Bloomed",
+    "title": "Flower Arrangements\nFor Your Special Moments",
+    "subtitle": "Premium fresh flowers for Bandung & Cimahi. Order today, delivered with love.",
+    "cta_catalog": "Browse Catalog",
+    "cta_wa": "Order via WhatsApp"
+  },
+  "catalog": {
+    "title": "Our Collection",
+    "subtitle": "A curated selection of premium fresh flowers",
+    "filter_all": "All",
+    "filter_size": "Size",
+    "filter_price": "Price",
+    "sort_newest": "Newest",
+    "sort_price_asc": "Price: Low to High",
+    "sort_price_desc": "Price: High to Low",
+    "search_placeholder": "Search flowers...",
+    "empty": "No products found",
+    "loading": "Loading products..."
+  },
+  "product": {
+    "size": "Size",
+    "stock": "Stock",
+    "price": "Price",
+    "original_price": "Original price",
+    "discount": "Discount",
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "custom_note_label": "Custom note (optional)",
+    "custom_note_placeholder": "E.g.: please include a card with the recipient's name...",
+    "stock_ready": "Available",
+    "stock_limited": "Limited",
+    "stock_habis": "Sold Out"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "empty_cta": "Browse Catalog",
+    "subtotal": "Subtotal",
+    "wrapping": "Wrapping",
+    "kartu_ucapan": "Greeting Card",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "remove": "Remove",
+    "quantity": "Quantity"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "name_label": "Full Name",
+    "name_placeholder": "Enter your name",
+    "phone_label": "WhatsApp Number",
+    "phone_placeholder": "628xxxxxxxxxx",
+    "wrapping_title": "Choose Wrapping",
+    "wrapping_none": "No Wrapping (Free)",
+    "wrapping_premium": "Premium Wrapping",
+    "wrapping_giftbox": "Gift Box",
+    "kartu_title": "Greeting Card",
+    "kartu_yes": "Yes, add a greeting card",
+    "kartu_no": "No, thank you",
+    "kartu_text_label": "Message for greeting card",
+    "kartu_text_placeholder": "Write your message here...",
+    "order_summary": "Order Summary",
+    "submit_wa": "Order via WhatsApp",
+    "note_wa": "You will be redirected to WhatsApp to confirm your order"
+  },
+  "footer": {
+    "tagline": "Freshly Bloomed, With Love",
+    "address": "Bandung, West Java, Indonesia",
+    "rights": "All rights reserved"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "back": "Back",
+    "see_all": "See all",
+    "dark_mode": "Dark Mode",
+    "light_mode": "Light Mode",
+    "language": "Language"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "catalog": "Katalog",
+    "about": "Tentang",
+    "cart": "Keranjang",
+    "checkout": "Checkout"
+  },
+  "hero": {
+    "tagline": "Freshly Bloomed",
+    "title": "Rangkaian Bunga\nUntuk Momen Spesialmu",
+    "subtitle": "Bunga segar premium untuk Bandung & Cimahi. Dipesan hari ini, dikirim dengan cinta.",
+    "cta_catalog": "Lihat Katalog",
+    "cta_wa": "Pesan via WhatsApp"
+  },
+  "catalog": {
+    "title": "Koleksi Kami",
+    "subtitle": "Pilihan bunga segar premium yang dipilih dengan teliti",
+    "filter_all": "Semua",
+    "filter_size": "Ukuran",
+    "filter_price": "Harga",
+    "sort_newest": "Terbaru",
+    "sort_price_asc": "Harga Terendah",
+    "sort_price_desc": "Harga Tertinggi",
+    "search_placeholder": "Cari bunga...",
+    "empty": "Tidak ada produk yang ditemukan",
+    "loading": "Memuat produk..."
+  },
+  "product": {
+    "size": "Ukuran",
+    "stock": "Stok",
+    "price": "Harga",
+    "original_price": "Harga asli",
+    "discount": "Diskon",
+    "add_to_cart": "Tambah ke Keranjang",
+    "buy_now": "Beli Sekarang",
+    "custom_note_label": "Catatan khusus (opsional)",
+    "custom_note_placeholder": "Contoh: sertakan kartu dengan nama penerima...",
+    "stock_ready": "Tersedia",
+    "stock_limited": "Terbatas",
+    "stock_habis": "Habis"
+  },
+  "cart": {
+    "title": "Keranjang Belanja",
+    "empty": "Keranjang kamu kosong",
+    "empty_cta": "Lihat Katalog",
+    "subtotal": "Subtotal",
+    "wrapping": "Wrapping",
+    "kartu_ucapan": "Kartu Ucapan",
+    "total": "Total",
+    "checkout": "Lanjut Checkout",
+    "remove": "Hapus",
+    "quantity": "Jumlah"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "name_label": "Nama Lengkap",
+    "name_placeholder": "Masukkan nama kamu",
+    "phone_label": "Nomor WhatsApp",
+    "phone_placeholder": "628xxxxxxxxxx",
+    "wrapping_title": "Pilih Wrapping",
+    "wrapping_none": "Tanpa Wrapping (Gratis)",
+    "wrapping_premium": "Premium Wrapping",
+    "wrapping_giftbox": "Gift Box",
+    "kartu_title": "Kartu Ucapan",
+    "kartu_yes": "Ya, tambahkan kartu ucapan",
+    "kartu_no": "Tidak perlu",
+    "kartu_text_label": "Pesan untuk kartu ucapan",
+    "kartu_text_placeholder": "Tulis pesanmu di sini...",
+    "order_summary": "Ringkasan Pesanan",
+    "submit_wa": "Pesan via WhatsApp",
+    "note_wa": "Kamu akan diarahkan ke WhatsApp untuk konfirmasi pesanan"
+  },
+  "footer": {
+    "tagline": "Freshly Bloomed, With Love",
+    "address": "Bandung, Jawa Barat, Indonesia",
+    "rights": "Semua hak dilindungi"
+  },
+  "common": {
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba lagi",
+    "back": "Kembali",
+    "see_all": "Lihat semua",
+    "dark_mode": "Mode Gelap",
+    "light_mode": "Mode Terang",
+    "language": "Bahasa"
+  }
+}
